@@ -1,5 +1,5 @@
 <!-- Banner ឬរូបភាពក្បាល -->
-<h1 align="center">សួស្តី! ខ្ញុំឈ្មោះ [ឈ្មោះរបស់អ្នក] 👋</h1>
+<h1 align="center">សួស្តី! ខ្ញុំឈ្មោះ ឡី លីន (Ley Lin)👋</h1>
 <h3 align="center">Full-Stack Developer ពីប្រទេសកម្ពុជា 🇰🇭</h3>
 
 ---
