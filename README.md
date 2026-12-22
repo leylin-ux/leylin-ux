@@ -1,4 +1,4 @@
-<h1 align="center">👋 សួស្តី! ខ្ញុំឈ្មោះ ថុន ភារ៉ា (Pheara Thon)</h1>
+<h1 align="center">👋 សួស្តី! ខ្ញុំឈ្មោះ ឡី​ លីន (Ley LIn)</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=435&lines=Web+Application+Developer" alt="Typing SVG" />
