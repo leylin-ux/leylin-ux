@@ -1,27 +1,56 @@
-<!-- Header Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b82f6,100:8b5cf6&height=200&section=header&text=Ley%20Lin&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Application%20Developer&descAlignY=60&descSize=20"/>
+<h1 align="center">Hi there, I'm Ley Lin (ឡី លីន) 👋</h1>
+<h3 align="center">Web Application Developer | Information Technology Student</h3>
 
-<!-- Typing SVG Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=សួស្តី!+ខ្ញុំឈ្មោះ+ឡី+លីន+(Ley+Lin)+%F0%9F%91%8B;Web+Application+Developer;Building+modern+web+%26+database+systems." alt="Typing SVG" />
-</p>
-
-<!-- Profile Views & Badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=3b82f6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=8b5cf6" alt="Followers" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=F59E0B&center=true&vCenter=true&width=450&lines=Building+modern+Web+Applications;Clean+UI%2FUX+%26+Database+Design;Turning+ideas+into+scalable+code" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 👨‍💻 អំពីខ្ញុំ (About Me)
 
-```yaml
-name: ឡី លីន (Ley Lin)
-role: Web Application Developer
-location: Cambodia 🇰🇭
-education: និស្សិតព័ត៌មានវិទ្យា (IT - Web Application Development)
-interests:
-  - បង្កើតគេហទំព័រ (Web Applications)
-  - ប្រព័ន្ធគ្រប់គ្រងទិន្នន័យ (Database Management Systems)
-goal: អភិវឌ្ឍខ្លួនជា Full-Stack Developer និងចូលរួមចំណែកក្នុងគម្រោងធំៗ
+* 🎓 និស្សិតព័ត៌មានវិទ្យា ឯកទេសអភិវឌ្ឍន៍កម្មវិធីវេបសាយ (IT - Web Application Development)
+* 🚀 ចាប់អារម្មណ៍ និងមានបទពិសោធន៍ក្នុងការបង្កើតគេហទំព័រ និងប្រព័ន្ធគ្រប់គ្រងទិន្នន័យ
+* 🎯 គោលដៅ៖ អភិវឌ្ឍខ្លួនជា Full-Stack Developer និងចូលរួមចំណែកក្នុងគម្រោងធំៗ
+
+---
+
+### 🛠️ បច្ចេកវិទ្យា និងឧបករណ៍ (Tech Stack)
+
+<table>
+  <tr>
+    <td align="center" width="120"><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" alt="Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend & DB</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql" alt="Backend" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
+    </td>
+  </tr>
+</table>
+
+---
+
+
+### 🤝 ទំនាក់ទំនង (Connect With Me)
+
+<p align="center">
+  <a href="mailto:your.email@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-1e293b?style=for-the-badge&logo=gmail&logoColor=f59e0b" alt="Gmail" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
+  </a>
+  <a href="https://t.me/YOUR_TELEGRAM" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-1e293b?style=for-the-badge&logo=telegram&logoColor=2CA5E0" alt="Telegram" />
+  </a>
+</p>
